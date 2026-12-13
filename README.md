@@ -61,7 +61,9 @@ sudo WAZUH_MANAGER='192.168.178.73' WAZUH_AGENT_NAME='ubuntu-target' dpkg -i ./w
 sudo systemctl daemon-reload && sudo systemctl enable --now wazuh-agent
 ```
 
-![Active Wazuh Agent](screenshots/Active Wazuh Agent.png)
+![Active Wazuh Agent](screenshots/Active%20Wazuh%20Agent.PNG)
+![VirtualBox Lab Architecture](screenshots/VirtualBox%20Lab%20Architecture.PNG)
+![Wazuh Security Events Alert Detection](screenshots/Wazuh%20Security%20Events%20Alert%20Detection.PNG)
 
 ---
 
@@ -76,7 +78,7 @@ nmap -sV -T4 192.168.178.76
 hydra -l laflame -P mini_pass.txt ssh://192.168.178.76 -t 4 -V
 ```
 
-![Hydra SSH Brute-Force Attack](screenshots/Hydra SSH Brute-Force Attack.png)
+![Hydra SSH Brute-Force Attack](screenshots/Hydra%20SSH%20Brute-Force%20Attack.PNG)
 
 ---
 
@@ -96,8 +98,8 @@ Inspecting the raw JSON alert confirmed full attribution of the attack vector:
 * **Targeted Account (`data.dstuser`):** `laflame`
 * **Alert Severity (`rule.level`):** `10`
 
-![Alert JSON Details Part 1](screenshots/Alert JSON Details Part 1.png)
-![Alert JSON Details Part 2](screenshots/Alert JSON Details Part 2.png)
+![Alert JSON Details Part 1](screenshots/Alert%20JSON%20Details%20Part%201.PNG)
+![Alert JSON Details Part 2](screenshots/Alert%20JSON%20Details%20Part%202.PNG)
 
 ---
 
@@ -108,7 +110,7 @@ Wazuh automatically enriched the telemetry and mapped the brute-force activity t
 * **Technique:** Brute Force (`T1110`) — **7 alerts**
 * **Sub-Technique:** Password Guessing (`T1110.001`) — **51 alerts**
 
-![MITRE ATT&CK Matrix Mapping](screenshots/MITRE ATT&CK Matrix Mapping.png)
+![MITRE ATT&CK Matrix Mapping](screenshots/MITRE%20ATT&CK%20Matrix%20Mapping.PNG)
 
 ---
 
